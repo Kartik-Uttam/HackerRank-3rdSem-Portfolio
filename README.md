@@ -1,4 +1,3 @@
-
 # HackerRank 3rd Sem Portfolio
 
 **Name:** Kartik Uttam | **USN:** R25EQ034 | ISE A, REVA University
